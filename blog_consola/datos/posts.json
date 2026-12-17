@@ -1,0 +1,13 @@
+[
+  {
+    "id": 1,
+    "titulo": "Mi primer post con POO",
+    "contenido": "Guardando y cargando objetos en formato JSON.",
+    "autor": {
+      "nombre": "Juan Ignacio",
+      "email": "juan@gmail.com"
+    },
+    "tags": ["python", "poo", "json"],
+    "estado": "publicado"
+  }
+]
